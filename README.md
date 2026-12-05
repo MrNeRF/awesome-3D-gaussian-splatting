@@ -70,6 +70,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [DriveStudio](https://github.com/ziyc/drivestudio) - Urban scene reconstruction framework
 - [GSCodecStudio](https://github.com/JasonLSC/GSCodec_Studio) - Compression and Dynamic splattings
 - [gaussian-splatting-lightning](https://github.com/yzslab/gaussian-splatting-lightning) - Derived algorithms plus an interactive web viewer
+- [XPR](https://github.com/key55/xpr) - An Extensible Cross-Platform Point-Based Differentiable Renderer
 
 ## Viewers & Game Engine Support
 
