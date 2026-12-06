@@ -26,6 +26,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 ### Courses & Tutorials
 
 - [MIT Inverse Rendering Lectures (Module 2)](https://www.scenerepresentations.org/courses/inverse-graphics-23/) - Academic deep dive into inverse rendering
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Open MCP server for searching new 3D Gaussian Splatting preprints on arXiv.
 - [3DGS Tutorial](https://3dgstutorial.github.io/) - Tutorial from the authors of the original 3DGS paper
 
 ### Datasets
