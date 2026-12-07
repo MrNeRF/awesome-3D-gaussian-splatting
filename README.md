@@ -116,6 +116,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [Nerfstudio Viser](https://github.com/viser-project/viser)
 - [Nerfstudio (gaussian_splatting branch)](https://github.com/yzslab/nerfstudio/tree/gaussian_splatting)
 - [Jupyter notebook viewer](https://github.com/shumash/gaussian-splatting/blob/mshugrina/interactive/interactive.ipynb)
+- [U3View](https://github.com/linzaixing/Universal-3D-Viewer) - Lightweight desktop viewer for 3DGS, meshes, point clouds, CAD and robot URDF models, with a [live demo](https://linzaixing.github.io/Universal-3D-Viewer/)
 
 ### Native Applications
 
