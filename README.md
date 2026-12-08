@@ -95,6 +95,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [A-Frame](https://github.com/quadjr/aframe-gaussian-splatting)
 - [splaTV](https://github.com/antimatter15/splaTV) - Viewer for 4D Gaussians, with a [live demo](http://antimatter15.com/splaTV/)
 - [WebRTC viewer](https://github.com/dylanebert/gaussian-viewer)
+- [Mint Gaussian Splat Viewer](https://mint.gg/gaussian-splat-viewer) - Hosted browser viewer (Spark, WebGL) for PLY, SPZ, SPLAT, KSPLAT, SOG and RAD files; files stay on the device
 
 **WebGPU**
 
