@@ -124,6 +124,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [Blender Add-on (404—GEN)](https://github.com/404-Repo/404-gen-blender-add-on)
 - [Houdini Viewport Renderer](https://github.com/rubendhz/houdini-gsplat-renderer) - HDK/GLSL implementation of Gaussian Splatting in Houdini
 - [iOS Metal Viewer](https://github.com/laanlabs/metal-splats)
+- [SplatKit](https://github.com/Xget7/splatkit) - Native viewer SDK for Android (Vulkan), iOS (Metal) and React Native, with GPU sorting, level of detail and tile streaming
 - [VR Support (OpenXR)](https://github.com/hyperlogic/splatapult)
 - [ROS2 Support](https://github.com/shadygm/ROSplat)
 - [Splat Local](https://github.com/michael-L-i/splat-local) - Video-to-3DGS pipeline running fully locally on Apple Silicon (COLMAP/GLOMAP poses, Metal-native training via Brush), with training checkpoints streamed live into a browser viewer
