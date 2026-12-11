@@ -82,6 +82,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [Unreal Plugin (XScene-UEPlugin)](https://github.com/xverse-engine/XScene-UEPlugin)
 - [PlayCanvas Engine](https://github.com/playcanvas/engine)
 - [Godot Plugin (gdgs)](https://github.com/ReconWorldLab/godot-gaussian-splatting) - Real-time 3DGS rendering plugin for Godot 4.3+
+- [Motion SDK](https://github.com/brainfish-ai/motion) - Open-source Rust/wgpu engine that draws Gaussian splats from .ply/.splat captures or sampled shapes, on WebGPU, WebGL2 and native
 
 ### Web Viewers
 
