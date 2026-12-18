@@ -173,6 +173,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [3D in Geospatial: NeRFs, Gaussian Splatting, and Spatial Computing](https://ckoziol.com/blog/2024/radiance_methods/)
 - [Capture Guide](https://medium.com/@heyulei/capture-images-for-gaussian-splatting-81d081bbc826) - Image capture tutorial
 - [Discussion about gs universal format](https://github.com/mkkellogg/GaussianSplats3D/issues/47#issuecomment-1801360116)
+- [3DGS Technical Deep Dive & Idea Lineage](https://awesome.papernotes.org/en/era5_genai_explosion/2023_3dgs/) - Long-form technical breakdown covering historical context, failed baselines, and citation lineage (see also [Top 100 3D Reconstruction Conference Papers](https://en.papernotes.org/topics/3d_reconstruction/))
 
 ### Talks
 
