@@ -151,6 +151,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [GSOPs for Houdini](https://github.com/cgnomads/GSOPs) - Houdini integration tools
 - [camorph](https://github.com/Fraunhofer-IIS/camorph) - Camera parameter conversion
 - [SuperSplat](https://github.com/playcanvas/supersplat) - Free, open source browser-based 3DGS editor with one-click publishing
+- [PLY Header Inspector](https://blenderapi.com/render-glossary/geometry/3d-file-formats) - Reads PLY, OBJ, STL and glTF headers locally in the browser (nothing is uploaded), detects 3DGS splat PLYs and reports splat count, spherical harmonics degree and vertex stride
 
 ## Learning Resources
 
