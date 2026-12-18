@@ -27,6 +27,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 
 - [MIT Inverse Rendering Lectures (Module 2)](https://www.scenerepresentations.org/courses/inverse-graphics-23/) - Academic deep dive into inverse rendering
 - [3DGS Tutorial](https://3dgstutorial.github.io/) - Tutorial from the authors of the original 3DGS paper
+- [3D Gaussian Splatting on CPU with TinyExp](https://hkust-sail.github.io/tinyexp/experiments/3d-vision/gaussian_splat/) - Fit 96 Gaussians to 24 bundled views in PyTorch, evaluate four held-out views and export a PLY. Includes an interactive Colab notebook.
 
 ### Datasets
 
