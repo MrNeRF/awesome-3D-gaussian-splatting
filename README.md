@@ -79,6 +79,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [Unity Plugin](https://github.com/aras-p/UnityGaussianSplatting)
 - [Unity Plugin (gsplat-unity)](https://github.com/wuyize25/gsplat-unity)
 - [Unity Plugin (DynGsplat-unity)](https://github.com/HiFi-Human/DynGsplat-unity) - For dynamic splattings
+- [Unity Plugin (MLSLabsGaussianSplattingRenderer-Unity)](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity)
 - [Unreal Plugin (MLSLabsGaussianSplattingRenderer-UE)](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE)
 - [Unreal Plugin (XScene-UEPlugin)](https://github.com/xverse-engine/XScene-UEPlugin)
 - [PlayCanvas Engine](https://github.com/playcanvas/engine)
