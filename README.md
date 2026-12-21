@@ -104,6 +104,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [gaussian-splatting-webgpu](https://github.com/MarcusAndreasSvensson/gaussian-splatting-webgpu)
 - [SuperSplat Viewer](https://github.com/playcanvas/supersplat-viewer) - High-performance splat viewer
 - [PlayCanvas Model Viewer](https://github.com/playcanvas/model-viewer) - Viewer for glTF and 3DGS assets
+- [ShramkoGSFPV](https://github.com/AndriiShramko/ShramkoGSFPV) - FPV drone simulator that flies a quadcopter through 3DGS scenes loaded from SuperSplat, with voxel collision and radio, gamepad or touch input
 
 ### Desktop Viewers
 
