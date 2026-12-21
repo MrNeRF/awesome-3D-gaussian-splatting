@@ -62,6 +62,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 | [3D-Gaussian-Splatting-Reconstruction](https://github.com/Chi-Blaze-B/3D-Gaussian-Splatting-Reconstruction) | Python | Apache-2.0 | Pure PyTorch implementation from video input — no CUDA compilation required, supports CPU/NVIDIA GPU backends, built-in pose estimator & GUI |
 | [MetalSplat](https://github.com/tchauffi/metalsplat) | PyTorch/Metal | MIT | Metal-based implementation for Apple Silicon GPUs on PyTorch with automatic kernel compilation at runtime |
 | [PERF-GS](https://github.com/electronicarts/perf-gs) ([project page](https://electronicarts.github.io/perf-gs/)) | Python/Slang | BSD-3-Clause | Fast, cross-vendor & low vram 3DGS trainer |
+| [Brush](https://github.com/ArthurBrussee/brush) | Rust/WGPU | Apache-2.0 | Cross-platform 3D Gaussian Splatting reconstruction and viewer |
 
 ### Frameworks
 
