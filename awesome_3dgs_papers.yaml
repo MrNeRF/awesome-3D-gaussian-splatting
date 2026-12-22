@@ -16240,3 +16240,39 @@
   thumbnail: assets/thumbnails/jia2026splaxel.jpg
   publication_date: '2026-06-17T01:27:41+00:00'
   date_source: arxiv
+- id: lee2026spectral
+  title: 'Spectral World Renderer: Unified 3D Hyperspectral Unmixing'
+  authors: Chia-Ming Lee, Yu-Jou Hsiao, Ming-Ching Chang, Xin Li, Yu-Lun Liu, Chih-Chung Hsu
+  year: '2026'
+  abstract: 'Hyperspectral images (HSI) preserve material evidence lost in RGB, yet 3D material
+    identification from multi-view HSI faces two obstacles. Spectral Gaussian splatting
+    reconstructs spectra accurately but leaves unmixing to per-pixel post-processing, while
+    multi-view hyperspectral capture is costly and real datasets lack pixel-level material
+    labels and sub-pixel proportions. We propose Spectral World Renderer (SWR), a material-
+    aware explicit representation that unifies 3D spectral reconstruction and unmixing: it
+    fits a Gaussian scaffold from RGB and decodes ray-Gaussian intersections into abundances
+    over a shared endmember dictionary. Additionally, appearance guidance prevents
+    spectrally similar materials from merging when intensity absorbs their brightness
+    differences. Moreover, SWR requires no material-label supervision during training. To
+    address the data gap, we further construct the SWR Benchmark (SWR-Bench): a coding-agent
+    pipeline generates eight indoor and outdoor worlds from measured reflectance, aligning
+    HSI with both annotations. SWR achieves the highest mIoU in all eight worlds and the
+    highest mean PSNR on each real dataset. On an 11-class urban world, it trains at least
+    3.67x faster than unmixing baselines; rendering averages 34.9 joint spectral and label
+    views/s over four worlds on a single RTX 4090.
+
+    '
+  project_page: https://ming053l.github.io/Spectral-World-Renderer/
+  paper: https://arxiv.org/pdf/2610.19520.pdf
+  code: https://github.com/ming053l/Spectral-World-Renderer
+  video: https://www.youtube.com/watch?v=3FrSH7MaSjU
+  tags:
+  - Code
+  - Dataset
+  - Project
+  - Rendering
+  - Segmentation
+  - Video
+  thumbnail: assets/thumbnails/lee2026spectral.jpg
+  publication_date: '2026-10-14T03:40:05+00:00'
+  date_source: arxiv
