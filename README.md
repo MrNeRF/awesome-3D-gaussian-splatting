@@ -59,7 +59,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 | [360-gaussian-splatting](https://github.com/inuex35/360-gaussian-splatting) | Python | | Trains splats directly from 360° images |
 | [2D Gaussian Splatting](https://github.com/OutofAi/2D-Gaussian-Splatting) | Jupyter | MIT | Notebook walkthrough of 2D gaussian splatting |
 | [DGSO](https://github.com/An-u-rag/stylized-gaussian-splatting) | Python | MIT | Style transfer applied during gaussian optimization |
-| [3D-Gaussian-Splatting-Reconstruction](https://github.com/Chi-Blaze-B/3D-Gaussian-Splatting-Reconstruction) | Python | Apache-2.0 | Pure PyTorch implementation from video input — no CUDA compilation required, supports CPU/NVIDIA GPU backends, built-in pose estimator & GUI |
+| [3D-Gaussian-Splatting-Reconstruction](https://github.com/Chi-Blaze-B/3D-Gaussian-Splatting-Reconstruction) | Python | Apache-2.0 | Video / image-folder → 3DGS .ply pipeline: PyTorch training with NVRTC tile rasterizer (runtime-compiled, PyTorch per-pixel fallback), built-in incremental SfM (ORB/SIFT, loop closure, pose-graph optimization, self-calibration) or external COLMAP, SH 0–3, focal self-calibration, resume support, hardware-adaptive config, PySide6 GUI + CLI, CPU/NVIDIA GPU; no manual CUDA extension build required |
 | [MetalSplat](https://github.com/tchauffi/metalsplat) | PyTorch/Metal | MIT | Metal-based implementation for Apple Silicon GPUs on PyTorch with automatic kernel compilation at runtime |
 | [PERF-GS](https://github.com/electronicarts/perf-gs) ([project page](https://electronicarts.github.io/perf-gs/)) | Python/Slang | BSD-3-Clause | Fast, cross-vendor & low vram 3DGS trainer |
 
