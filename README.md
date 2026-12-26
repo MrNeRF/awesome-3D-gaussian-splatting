@@ -152,6 +152,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [GSOPs for Houdini](https://github.com/cgnomads/GSOPs) - Houdini integration tools
 - [camorph](https://github.com/Fraunhofer-IIS/camorph) - Camera parameter conversion
 - [SuperSplat](https://github.com/playcanvas/supersplat) - Free, open source browser-based 3DGS editor with one-click publishing
+- [Splat Passport](https://github.com/gamail767yo-a11y/splat-passport) - Local CLI for comparing the same PLY Gaussian splat in Spark and PlayCanvas with matched cameras and reproducible image evidence.
 
 ## Learning Resources
 
