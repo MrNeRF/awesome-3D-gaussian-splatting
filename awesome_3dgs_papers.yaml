@@ -1,3 +1,40 @@
+- id: huang2026flash4dgs
+  title: 'Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering'
+  authors: Guoxi Huang, Ge Gao, Zipeng Qi, Haoran Wang, Zeke Xie, Nantheera Anantrasirichai
+  year: '2026'
+  abstract: 'Capturing view- and time-dependent appearance with explicit Gaussian models
+    can be costly when every primitive receives a full angular-temporal basis. Gaussians
+    contribute unequally to rendered images, and their needs for directional and temporal
+    variation differ. Uniform allocation therefore devotes storage and computation
+    to capacity that may do little for reconstruction. Useful extensions are hard
+    to identify before fitting them, because motion and residual magnitude are indirect
+    cues, and updates to different Gaussians can interact. We introduce Flash4DGS,
+    which activates appearance capacity only after verifying that a concrete joint
+    update improves rendering. Starting from base color, we probe candidate four-dimensional
+    spherical-harmonic (4DSH) bands with zero coefficients, preserving the current
+    rendering. Cross-observation gradient agreement yields bounded coefficient updates,
+    accepted only if they jointly lower the rendering loss on two disjoint sets of
+    sampled observations not used to construct them. We evaluate on Neural 3D Video,
+    MeetRoom, Technicolor light-field, and VRU Basketball. On Neural 3D Video, after
+    the same 7k iterations on the same backbone, our method improves PSNR over Uniform
+    4DSH by 0.86 dB with 6.4% of non-DC coefficient rows active and 4.8x smaller models,
+    while rendering at 3387 FPS. Code and pretrained weights are available at https://github.com/BinCVER/Flash4DGS.
+
+    '
+  project_page: https://bincver.github.io/Flash4DGS/
+  paper: https://arxiv.org/pdf/2612.30011.pdf
+  code: https://github.com/BinCVER/Flash4DGS
+  video: null
+  tags:
+  - Acceleration
+  - Code
+  - Compression
+  - Dynamic
+  - Project
+  - Rendering
+  thumbnail: assets/thumbnails/huang2026flash4dgs.jpg
+  publication_date: '2026-12-18T04:18:10+00:00'
+  date_source: arxiv
 - id: wang2026robust
   title: Robust, Estimator-Agnostic Dynamic 3DGS Compression
   authors: Chenjunjie Wang, Zixi Huang, Yao Wang, Jona Ballé
