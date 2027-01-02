@@ -128,6 +128,7 @@ Visit our comprehensive, searchable database of 3D Gaussian Splatting papers:
 - [VR Support (OpenXR)](https://github.com/hyperlogic/splatapult)
 - [ROS2 Support](https://github.com/shadygm/ROSplat)
 - [Splat Local](https://github.com/michael-L-i/splat-local) - Video-to-3DGS pipeline running fully locally on Apple Silicon (COLMAP/GLOMAP poses, Metal-native training via Brush), with training checkpoints streamed live into a browser viewer
+- [MOV.3D](https://github.com/davisoare55/mov-to-3d) - Local, open-source (GPL-3.0) monocular 3D camera/object/human tracking and 4D Gaussian Splatting desktop app for macOS (Apple silicon) and Windows 11, exporting to Blender, After Effects, and DaVinci Resolve Fusion with CLI and MCP server
 
 ## Tools & Utilities
 
